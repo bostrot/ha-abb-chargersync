@@ -112,6 +112,9 @@ binary frame format.
 - The app allows one relay connection per charger. Using the app while Home Assistant is
   polling may interrupt either side.
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## License
 
 MIT
